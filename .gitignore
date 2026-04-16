@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.npy
+analysis_output/
+output/
+output_cleaned/
+output_test/
+.huggingface/
+.cache/

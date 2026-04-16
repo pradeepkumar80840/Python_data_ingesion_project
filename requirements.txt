@@ -1,0 +1,7 @@
+beautifulsoup4
+numpy
+pandas
+playwright
+requests
+scikit-learn
+sentence-transformers
